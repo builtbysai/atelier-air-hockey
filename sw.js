@@ -1,4 +1,4 @@
-const CACHE = 'atelier-air-hockey-bc2ddf3e91ce';
+const CACHE = 'atelier-air-hockey-4cc195630db1';
 const CORE = [
   './',
   './index.html',
